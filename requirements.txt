@@ -1,0 +1,7 @@
+flask>=2.3.0
+flask-cors
+opencv-python
+pandas
+numpy
+onnxruntime
+Pillow
